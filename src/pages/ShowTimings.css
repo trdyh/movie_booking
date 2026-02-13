@@ -1,0 +1,162 @@
+.container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* ================= DATE SECTION ================= */
+
+.date-section {
+  margin-top: 20px;
+}
+
+.date-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  overflow-x: auto;          /* Horizontal scroll */
+  padding: 10px 0;
+  margin-top: 15px;
+  scroll-behavior: smooth;
+  justify-content:center;
+}
+
+.date-buttons::-webkit-scrollbar {
+  height: 6px;
+}
+
+.date-buttons::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.date-btn {
+  flex: 0 0 auto;            /* Prevent vertical stacking */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  min-width: 75px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.date-btn:hover {
+  background: #f2f2f2;
+}
+
+.active-date {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+}
+
+/* ================= TIME SECTION ================= */
+
+.time-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.time-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.time-btn:hover {
+  background: #eee;
+}
+
+.active-time {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+}
+
+/* ================= SCREEN ================= */
+
+.screen {
+  margin: 30px auto;
+  width: 60%;
+  padding: 10px;
+  background: linear-gradient(to right, #bbb, #ddd, #bbb);
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= FRONT/BACK LABEL ================= */
+
+.front-label,
+.back-label {
+  font-weight: bold;
+  margin: 10px;
+  color: #555;
+}
+
+/* ================= SEATS ================= */
+
+.seat-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.seat-row {
+  display: flex;
+  gap: 10px;
+  margin: 8px;
+}
+
+.seat {
+  width: 45px;
+  height: 45px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.seat:hover {
+  background: #bdbdbd;
+}
+
+.selected {
+  background: #ff4d4d;
+  color: white;
+}
+
+/* ================= SUMMARY ================= */
+
+.summary {
+  margin-top: 30px;
+}
+
+.confirm-btn {
+  padding: 12px 25px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover {
+  background: #333;
+}
